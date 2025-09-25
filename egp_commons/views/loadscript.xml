@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Assets are now loaded via the assets key in __manifest__.py
+    <template id="assets_frontend" inherit_id="web.assets_frontend" name="EGP Website Assets">
+        <xpath expr="//link[last()]" position="after">
+            <link rel="stylesheet" type="text/css" href="/egp_commons/static/src/css/custom.css"/>
+        </xpath>
+    </template>
+
+    <template id="assets_backend" name="EGP Backend assets" inherit_id="web.assets_backend">
+        <xpath expr="//link[last()]" position="after">
+            <link rel="stylesheet" type="text/css" href="/egp_commons/static/src/css/backend.css"/>
+        </xpath>
+    </template>
+    -->
+</odoo>

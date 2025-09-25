@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="pledge_view_form" model="ir.ui.view">
+            <field name="name">egp.pledge.vote.form</field>
+            <field name="model">egp.pledge.vote</field>
+            <field name="arch" type="xml">
+                <form string="Pledge Form">
+                    <header>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,verified,unsubscribe"/>
+                    </header>
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="email"/>
+                                <field name="country"/>
+                                <field name="language"/>
+                                <field name="token_generated_at" readonly="1"/>
+                                <field name="is_token_expired" readonly="1"/>
+                            </group>
+                            <group>
+                                <field name="active" invisible="1"/>
+                                <field name="referral_code" readonly="1"/>
+                                <field name="parent_id"/>
+                                <field name="verification_token" readonly="1"/>
+                            </group>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="pledge_vote_search" model="ir.ui.view">
+            <field name="name">egp.pledge.vote.search</field>
+            <field name="model">egp.pledge.vote</field>
+            <field name="arch" type="xml">
+                <search string="Search Pledge">
+                    <field name="email" string="Email"/>
+                    <field name="active" string="Email"/>
+                    <field name="country" string="Country"/>
+                    <field name="language" string="Language"/>
+                    <field name="is_token_expired" string="Is Token Expired"/>
+                    <field name="referral_code" string="Referral Code"/>
+                    <field name="parent_id" string="Referred By"/>
+                    <filter string="Draft" name="draft" domain="[('state','=','draft')]"/>
+                    <filter string="Verified" name="verified" domain="[('state','=','verified')]"/>
+                    <filter string="Unsubscribed" name="unsubscribed" domain="[('state','=','unsubscribe')]"/>
+                    <separator/>
+                    <filter string="Archived" name="inactive" domain="[('active', '=', False)]"/>
+                    <group expand="0" string="Group By">
+                        <filter string="Country" name="group_by_country" context="{'group_by':'country'}"/>
+                        <filter string="Language" name="group_by_language" context="{'group_by':'language'}"/>
+                        <filter string="State" name="group_by_state" context="{'group_by':'state'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+
+        <record id="pledge_view_tree" model="ir.ui.view">
+            <field name="name">egp.pledge.vote.tree</field>
+            <field name="model">egp.pledge.vote</field>
+            <field name="arch" type="xml">
+                <tree string="Pledge Tree">
+                    <field name="email"/>
+                    <field name="country"/>
+                    <field name="language"/>
+                    <field name="referral_code"/>
+                    <field name="unsubscription_token"/>
+                    <field name="parent_id"/>
+                    <field name="state"/>
+                    <field name="is_manually_imported"/>
+                </tree>
+            </field>
+        </record>
+        <record id="pledge_view_search" model="ir.ui.view">
+            <field name="name">pledge.search</field>
+            <field name="model">egp.pledge.vote</field>
+            <field name="arch" type="xml">
+                <search string="Archive Search">
+                    <filter name="archive" string="Archived" domain="[('active', '=', False)]"/>
+                </search>
+            </field>
+        </record>
+
+        <record id="pledge_action" model="ir.actions.act_window">
+            <field name="name">Remind me Contacts</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">egp.pledge.vote</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem name="Remind me Contacts" id="pledge_contacts" parent="contacts.menu_contacts" action="pledge_action"
+                  sequence="2"/>
+    </data>
+</odoo>

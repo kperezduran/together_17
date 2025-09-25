@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="mail_template_confirm_pledge_validation_token" model="mail.template">
+            <field name="name">Pledge Registration - Validation</field>
+            <field name="model_id" ref="egp_commons.model_egp_pledge_vote"/>
+            <field name="subject">Verify your e-mail address to start receiving voting reminders</field>
+            <field name="email_from">${'elections@elections.europa.eu'}</field>
+            <field name="email_to">${(object.email | safe)}</field>
+            <field name="body_html" type="html">
+                <table width="600" border="0" align="center" cellpadding="4" cellspacing="4">
+                    <tbody>
+                        <tr>
+                            <td>&#160;</td>
+                        </tr>
+                        <tr>
+                            <td colspan="6">
+                                <img src="/egp_website/static/src/img/email_logo-header/${object.country}.jpg"
+                                     alt="Use your vote logo - European Elections : 6-9 june 2024"
+                                     width="600" height="200"/>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="7" style="padding: 0 30px;">
+
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 25px; color: #1E1E1E;">
+                                    <strong>Hello,</strong>
+                                    <br/>
+                                    <br/>
+                                </p>
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    Thank you for planning to vote in the 2024 European elections!
+                                    <br/>
+                                    Please verify your information by clicking on the link below and ensure you receive your reminder to vote:
+                                    <br/>
+                                </p>
+                                <p>
+                                    <a href="https://elections.europa.eu/en/use-your-vote/?step=2&amp;email=${object.email}&amp;token=${object.verification_token}"
+                                       style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color:#0C4DA2;">
+                                        <strong>https://elections.europa.eu/en/use-your-vote/?step=2&amp;email=${object.email}&amp;token=${object.verification_token}</strong>
+                                    </a>
+                                    <br/>
+                                    <br/>
+                                </p>
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    OR use the following code:
+                                    <br/>
+                                    <br/>
+                                </p>
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    <strong>${object.verification_token}</strong>
+                                    <br/>
+                                    <br/>
+                                    <br/>
+                                </p>
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    Thanks for signing up and ensuring you don’t forget to use your vote at the European Elections.
+                                    <br/>
+                                    <br/>
+                                </p>
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    <strong>The European elections Team</strong>
+                                    <br/>
+                                    <br/>
+                                </p>
+
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <img src="/egp_website/static/src/img/email_small_pe_logo/logo-ee24-${object.language}.jpg" width="155" height="40"
+                                     alt="European Parliament logo"/>
+                            </td>
+                            <td>&#160;</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 14px; color: #1E1E1E;">
+                                    To unsubscribe, please
+                                    <a href="https://elections.europa.eu/en/use-your-vote/?step=0&amp;email=${object.email}&amp;token=${object.unsubscription_token}"
+                                       style="color:#0C4DA2;">click on this link.
+                                    </a>
+                                </p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </field>
+            <field name="lang">${object.lang}</field>
+            <field name="auto_delete" eval="True"/>
+        </record>
+
+
+        <record id="mail_template_confirm_pledge_registration" model="mail.template">
+            <field name="name">Pledge Registration - Confirmation</field>
+            <field name="model_id" ref="egp_commons.model_egp_pledge_vote"/>
+            <field name="subject">Welcome! You are now registered to receive your voting reminders</field>
+            <field name="email_from">${'elections@elections.europa.eu'}</field>
+            <field name="email_to">${(object.email | safe)}</field>
+            <field name="body_html" type="html">
+                <table width="600" border="0" align="center" cellpadding="4" cellspacing="4">
+                    <tbody>
+                        <tr>
+                            <td>&#160;</td>
+                        </tr>
+                        <tr>
+                            <td colspan="6">
+                                <img src="/egp_website/static/src/img/email_logo-header/${object.country}.jpg"
+                                     alt="Use your vote logo - European Elections : 6-9 june 2024"
+                                     width="600" height="200"/>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 25px; color: #1E1E1E;">
+                                    <strong>Hello,</strong>
+                                    <br/>
+                                    <br/>
+                                </p>
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    You are now registered to receive voting reminders for the upcoming European elections.
+                                    <br/>
+                                    <br/>
+                                    Country of voting: ${object.country_name}
+                                    <br/>
+                                    Date of elections: ${object.election_date}
+                                    <br/>
+                                    <br/>
+                                    We respect your time and your inbox. You will only receive a few, strategically timed emails with practical information about the elections.
+                                    <br/>
+                                    <br/>
+                                    <strong>Want to take further action? Here are some quick steps:</strong>
+                                    <br/>
+                                    <br/>
+                                </p>
+<!--                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">-->
+<!--                                    <strong>&#8226; Mark your calendar!</strong>-->
+<!--                                    <br/>-->
+<!--                                    Add the election dates to your calendar now and make sure you don’t forget to use your vote.-->
+<!--                                    <br/>-->
+<!--                                    <br/>-->
+<!--                                </p>-->
+<!--                                <div style="display: none">-->
+<!--                                    % set date_begin = format_datetime(object.election_start_date, tz='UTC',-->
+<!--                                    dt_format="yyyyMMdd'T'HHmmss'Z'")-->
+<!--                                    % set date_end = format_datetime(object.election_end_date, tz='UTC',-->
+<!--                                    dt_format="yyyyMMdd'T'HHmmss'Z'")-->
+<!--                                </div>-->
+<!--                                <p>-->
+<!--                                    <a href="https://www.google.com/calendar/render?action=TEMPLATE&amp;text=Election Date&amp;dates=${date_begin}/${date_end}"-->
+<!--                                       style="background-color: #FFFFFF; color: #008400; display: inline-block; text-align: center; text-decoration: none;">-->
+<!--                                        <span style="font-family:Helvetica, Arial, sans-serif; font-size: 18px; padding: 12px 15px; color: #008400; font-weight: bold; text-decoration: none; vertical-align: middle; border: solid 2px #008400;">-->
+<!--                                            Google-->
+<!--                                        </span>-->
+<!--                                    </a>-->
+<!--                                    <a href="/mail/${object.id}/ics"-->
+<!--                                       style="background-color: #FFFFFF; color: #008400; display: inline-block; text-align: center; text-decoration: none;">-->
+<!--                                        <span style="font-family:Helvetica, Arial, sans-serif; font-size: 18px; padding: 12px 15px; color: #008400; font-weight: bold; text-decoration: none; vertical-align: middle; border: solid 2px #008400;">-->
+<!--                                            Outlook-->
+<!--                                        </span>-->
+<!--                                    </a>-->
+<!--                                    <a href="https://calendar.yahoo.com/?v=60&amp;view=d&amp;type=20&amp;title=Election Date&amp;st=${date_begin}&amp;et=${date_end}"-->
+<!--                                       style="background-color: #FFFFFF; color: #008400; display: inline-block; text-align: center; text-decoration: none;">-->
+<!--                                        <span style="font-family:Helvetica, Arial, sans-serif; font-size: 18px; padding: 12px 15px; color: #008400; font-weight: bold; text-decoration: none; vertical-align: middle; border: solid 2px #008400;">-->
+<!--                                            Yahoo-->
+<!--                                        </span>-->
+<!--                                    </a>-->
+<!--                                </p>-->
+
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    <strong>&#8226; Stay informed!</strong>
+                                    <br/>
+                                    Find further information on the European elections 2024 with guidance on when, where and how to cast your vote:<a href="https://elections.europa.eu/en/"
+                                       style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color:#0C4DA2;">
+                                        https://elections.europa.eu/en/</a>.
+                                    <br/>
+                                    <br/>
+                                </p>
+
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    <strong>&#8226; Get involved!</strong>
+                                    <br/>
+                                    Join  together.eu to connect with citizens, learn new skills, all while encouraging others to vote in the European elections 2024.
+                                    <br/>
+                                    <br/>
+                                </p>
+
+                                <p>
+                                    <a href="https://together.europarl.europa.eu/"
+                                       style="background-color: #008400; color: #FFFFFF; display: inline-block; min-width: 200px; padding: 15px; text-align: center; text-decoration: none;">
+                                        <span style="font-family:Helvetica, Arial, sans-serif; font-size: 18px; color: #FFFFFF; font-weight: bold; text-decoration: none; vertical-align: middle;">
+                                            Join together.eu
+                                        </span>
+                                    </a>
+                                </p>
+
+                                <br/>
+                                <br/>
+                                <br/>
+
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    <strong>&#8226; Spread the word! #UseYourVote</strong>
+                                    <br/>
+                                    Encourage your friends and family to vote too! The more people vote, the stronger democracy becomes.
+                                    <br/>
+                                    <br/>
+                                </p>
+
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    <strong>The European elections team</strong>
+                                    <br/>
+                                    <br/>
+                                </p>
+
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <img src="/egp_website/static/src/img/email_small_pe_logo/logo-ee24-${object.language}.jpg" width="155" height="40"
+                                     alt="European Parliament logo"/>
+                            </td>
+                            <td>&#160;</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 20px; color: #1E1E1E;">
+                                    You are receiving this information because you subscribed to #UseYourVote.</p>
+                                <p style="font-family:Helvetica, Arial, sans-serif; font-size: 14px; color: #1E1E1E;">
+                                    To unsubscribe, please
+                                    <a href="https://elections.europa.eu/en/use-your-vote/?step=0&amp;email=${object.email}&amp;token=${object.unsubscription_token}"
+                                       style="color:#0C4DA2;">click on this link.
+                                    </a>
+                                </p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </field>
+            <field name="lang">${object.lang}</field>
+            <field name="auto_delete" eval="True"/>
+        </record>
+    </data>
+</odoo>

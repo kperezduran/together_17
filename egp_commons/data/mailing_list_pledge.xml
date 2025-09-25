@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="pledge_mailing_list_hr" model="mailing.list">
+            <field name="name">Remind Me - Croatia</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_cy" model="mailing.list">
+            <field name="name">Remind Me - Cyprus</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_cz" model="mailing.list">
+            <field name="name">Remind Me - Czech Republic</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_dk" model="mailing.list">
+            <field name="name">Remind Me - Denmark</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_ee" model="mailing.list">
+            <field name="name">Remind Me - Estonia</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_de" model="mailing.list">
+            <field name="name">Remind Me - Germany</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_gr" model="mailing.list">
+            <field name="name">Remind Me - Greece</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_ie" model="mailing.list">
+            <field name="name">Remind Me - Ireland</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_lv" model="mailing.list">
+            <field name="name">Remind Me - Latvia</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_lt" model="mailing.list">
+            <field name="name">Remind Me - Lithuania</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_lu" model="mailing.list">
+            <field name="name">Remind Me - Luxembourg</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_mt" model="mailing.list">
+            <field name="name">Remind Me - Malta</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_ro" model="mailing.list">
+            <field name="name">Remind Me - Romania</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_es" model="mailing.list">
+            <field name="name">Remind Me - Spain</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_pt" model="mailing.list">
+            <field name="name">Remind Me - Portugal</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_bg" model="mailing.list">
+            <field name="name">Remind Me - Bulgaria</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_fi" model="mailing.list">
+            <field name="name">Remind Me - Finland</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_hu" model="mailing.list">
+            <field name="name">Remind Me - Hungary</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_it" model="mailing.list">
+            <field name="name">Remind Me - Italy</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_nl" model="mailing.list">
+            <field name="name">Remind Me - Netherlands</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_pl" model="mailing.list">
+            <field name="name">Remind Me - Poland</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_sk" model="mailing.list">
+            <field name="name">Remind Me - Slovakia</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_si" model="mailing.list">
+            <field name="name">Remind Me - Slovenia</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_se" model="mailing.list">
+            <field name="name">Remind Me - Sweden</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_us" model="mailing.list">
+            <field name="name">Remind Me - United States of America</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_other" model="mailing.list">
+            <field name="name">Remind Me - Other</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_fr" model="mailing.list">
+            <field name="name">Remind Me - France</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_at" model="mailing.list">
+            <field name="name">Remind Me - Austria</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_be" model="mailing.list">
+            <field name="name">Remind Me - Belgium</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+
+        <record id="pledge_mailing_list_gb" model="mailing.list">
+            <field name="name">Remind Me - United Kingdom</field>
+            <field name="is_pledge_list">True</field>
+        </record>
+    </data>
+</odoo>

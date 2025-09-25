@@ -1,0 +1,10 @@
+body.o_in_iframe #oe_snippets .email_designer_top_actions .btn {
+    align-items: center !important;
+    width: 24px !important;
+    height: 24px !important;
+    background-color: #337ab7 !important;
+    border: 1px solid #2e6da4 !important;
+    border-radius: 4px !important;
+    padding: 0 !important;
+    margin-left: 5px !important;
+}
