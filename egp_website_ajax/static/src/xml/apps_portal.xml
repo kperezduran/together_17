@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+  <t t-name="egp_website_ajax.PortalApp">
+    <div class="egp-portal-app">
+      <div class="alert alert-info">Portal (OWL) placeholder. Section: <t t-esc="props.section || 'home'"/></div>
+    </div>
+  </t>
+
+  <t t-name="egp_website_ajax.ProfileApp">
+    <div class="egp-profile-app">
+      <div class="alert alert-info">Profile (OWL) placeholder.</div>
+    </div>
+  </t>
+
+  <t t-name="egp_website_ajax.PartnersWebsiteApp">
+    <div class="egp-partners-website-app">
+      <div class="alert alert-info">Partners Website (OWL) placeholder.</div>
+    </div>
+  </t>
+
+  <t t-name="egp_website_ajax.DcApp">
+    <div class="egp-dc-app">
+      <div class="alert alert-info">Download Center (OWL) placeholder.</div>
+    </div>
+  </t>
+
+  <t t-name="egp_website_ajax.DcUploadApp">
+    <div class="egp-dc-upload-app">
+      <div class="alert alert-info">Download Center Upload (OWL) placeholder.</div>
+    </div>
+  </t>
+
+  <t t-name="egp_website_ajax.EventApp">
+    <div class="egp-event-app">
+      <div class="alert alert-info">Event (OWL) placeholder.</div>
+    </div>
+  </t>
+
+  <t t-name="egp_website_ajax.GetInTouchApp">
+    <div class="egp-get-in-touch-app">
+      <div class="alert alert-info">Get In Touch (OWL) placeholder.</div>
+    </div>
+  </t>
+
+  <t t-name="egp_website_ajax.PartnerApp">
+    <div class="egp-partner-app">
+      <div class="alert alert-info">Partner (OWL) placeholder.</div>
+    </div>
+  </t>
+</templates>

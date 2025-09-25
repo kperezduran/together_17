@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+  <!-- OWL template for a minimal Register Button component -->
+  <t t-name="egp_website_ajax.RegisterButton">
+    <div class="egp-register" t-att-data-param="props.param" t-att-data-success-message="props.successMessage" t-att-data-failure-message="props.failureMessage">
+      <button type="button" class="btn egp-register-btn" t-on-click="onClick" t-att-disabled="state.loading">
+        <t t-if="!state.loading">
+          <t t-esc="props.label || 'Register'"/>
+        </t>
+        <t t-if="state.loading">...</t>
+      </button>
+      <t t-if="state.error">
+        <div class="text-danger small mt-2" t-esc="state.error"/>
+      </t>
+      <t t-if="state.done">
+        <div class="text-success small mt-2" t-esc="props.successMessage || 'You are now registered to this event and we sent you a confirmation email. See you soon!'"/>
+      </t>
+    </div>
+  </t>
+</templates>

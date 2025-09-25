@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+  <!-- Event Registration Flow (OWL) -->
+  <t t-name="egp_website_ajax.EventFlow">
+    <div class="egp-event-flow">
+      <!-- Screen: website_register -->
+      <t t-if="state.screen === 'website_register'">
+        <div class="egp-website-register">
+          <h3>Register on Together</h3>
+          <t t-if="state.loadingRegions">
+            <div>Loading regions…</div>
+          </t>
+          <t t-elif="state.error">
+            <div class="text-danger" t-esc="state.error"/>
+          </t>
+          <t t-else="">
+            <div class="small text-muted">Regions available: <t t-esc="state.regions.length"/></div>
+          </t>
+          <div class="mt-3">
+            <button type="button" class="btn btn-primary" t-on-click="() => goTo('login')">Login</button>
+            <button type="button" class="btn btn-outline-primary ms-2" t-on-click="() => goTo('event_register')">Continue as guest</button>
+          </div>
+        </div>
+      </t>
+
+      <!-- Screen: volunteer_register (placeholder) -->
+      <t t-if="state.screen === 'volunteer_register'">
+        <div class="egp-volunteer-register">
+          <div class="alert alert-info">Volunteer registration (to be ported). If you already have an account, please login.</div>
+          <div class="mt-2">
+            <button type="button" class="btn btn-secondary" t-on-click="() => goTo('login')">Login</button>
+          </div>
+        </div>
+      </t>
+
+      <!-- Screen: event_register uses RegisterButton -->
+      <t t-if="state.screen === 'event_register'">
+        <div class="egp-event-register">
+          <div class="egp-register-mount"
+               data-owl-register="1"
+               t-att-data-param="props.param"
+               data-label="Register"
+               data-success-message="You are now registered to this event and we sent you a confirmation email. See you soon!"
+               data-failure-message="Registration failed"
+               t-on-egp-register-done="() => goTo('confirmation')">
+          </div>
+          <div class="mt-3">
+            <button type="button" class="btn btn-link" t-on-click="() => goTo('website_register')">Back</button>
+          </div>
+        </div>
+      </t>
+
+      <!-- Screen: login (placeholder) -->
+      <t t-if="state.screen === 'login'">
+        <div class="egp-login">
+          <div class="alert alert-secondary">Login screen placeholder. After successful login, we will return to the previous flow.</div>
+          <div class="mt-2">
+            <button type="button" class="btn btn-primary" t-on-click="onAfterLogin">Simulate Login</button>
+          </div>
+        </div>
+      </t>
+
+      <!-- Screen: confirmation -->
+      <t t-if="state.screen === 'confirmation'">
+        <div class="egp-confirmation alert alert-success">
+          You are now registered to this event and we sent you a confirmation email. See you soon!
+        </div>
+      </t>
+    </div>
+  </t>
+</templates>
