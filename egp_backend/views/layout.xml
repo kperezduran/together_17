@@ -1,0 +1,8 @@
+<odoo>
+    <template id="custom_title" inherit_id="web.layout" name="Custom Backend Title">
+        <xpath expr="//title" position="replace">
+            <title>Together</title>
+        </xpath>
+    </template>
+</odoo>
+

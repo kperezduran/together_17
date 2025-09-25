@@ -1,0 +1,21 @@
+// Generic fixes for any btn-primary class
+.btn.btn-primary,
+.o-kanban-button-new,
+.o_form_button_create,
+.o_list_button_add,
+.o_form_button_save,
+.o_form_button_edit,
+.o_list_button_discard,
+.o_form_button_cancel {
+  background-color: #094BA2 !important;
+  border-color: #094BA2 !important;
+  color: #fff !important;
+}
+
+// Handle hover state if needed
+.btn.btn-primary:hover,
+.o-kanban-button-new:hover {
+  background-color: darken(#094BA2, 5%) !important;
+  border-color: darken(#094BA2, 5%) !important;
+}
+

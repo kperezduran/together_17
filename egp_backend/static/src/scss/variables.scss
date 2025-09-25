@@ -1,0 +1,13 @@
+// Set before Odoo and Bootstrap variables load
+$o-brand-primary: #094BA2 !default;
+$o-brand-secondary: #094BA2 !default;
+$o-brand-odoo: #094BA2 !default;
+$primary: #094BA2 !default;
+
+// Optional: root variable overrides (fallback in case SCSS doesn’t recompile)
+:root {
+  --o-brand-primary: #094BA2;
+  --o-brand-secondary: #094BA2;
+  --o-brand-odoo: #094BA2;
+}
+
